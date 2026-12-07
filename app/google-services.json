@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "118357507960",
+    "project_id": "movieswipe-804c0",
+    "storage_bucket": "movieswipe-804c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118357507960:android:7b8c63dcd616596a69528d",
+        "android_client_info": {
+          "package_name": "com.example.movieswipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJy3OyYK8cxXfLJKz-i1za-n1PnoDHA0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
